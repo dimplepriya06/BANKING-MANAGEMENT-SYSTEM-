@@ -1,0 +1,1 @@
+{'priya': {'password': '12345', 'balance': 1200, 'transactions': ['Deposited 1000']}}
